@@ -1,0 +1,31 @@
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  padding: 24px 0;
+  border-top: 1px solid #eee;
+}
+
+.detail-label {
+  font-size: 13px;
+  color: #777;
+  margin-bottom: 8px;
+}
+
+.detail-description {
+  padding: 24px 0;
+  border-top: 1px solid #eee;
+}
+
+.description-text {
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.detail-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
